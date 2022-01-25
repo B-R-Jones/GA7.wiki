@@ -3,7 +3,8 @@ The Propagation component allows the simulation to create a new generation based
 
 # Dependencies
 <details>
-<summary> The Propogation component depends on the following inclusions:</summary>
+The Propogation component depends on the following inclusions:
+<summary>Click to view dependencies</summary>
 
 
 * ## iostream
