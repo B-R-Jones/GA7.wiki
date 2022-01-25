@@ -1,12 +1,12 @@
-## Introduction
+# Introduction
 The Propagation component allows the simulation to create a new generation based off of the fittest parents of the previous generation. Currently, only one method of propagating a new generation is implemented, with more planned for future updates.
 
-## Dependencies
+# Dependencies
 The Propogation component depends on the following inclusions:
 * iostream
 > iostream is required in virtually all components to allow some form of either input or output to the console.
 
-* nlohmann/json.hpp
+* # nlohmann/json.hpp
 > The much-loved nlohman JSON library is what allows us to create virtually every object within the simulation and is necessary to create the newest individuals and their constituent genes.
 
 * fitness.h
