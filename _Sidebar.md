@@ -15,7 +15,7 @@ Because learning is fun, and learning hard things is even better.
 Listed below are each of the core components of GA7. Follow the link for more details on each section.
 
 ## [Constructors](https://github.com/B-R-Jones/GA7/wiki/Constructors)
-> Constructors are responsible for building each component of our simulation, from a single gene to the entire population
+> Constructors are responsible for building each component of the simulation, from a single gene to the entire population
 
 ## [Expression](https://github.com/B-R-Jones/GA7/wiki/Expression)
 > Expression allows each gene to be turned on/off and accumulate values accordingly to influence genetic fitness.
