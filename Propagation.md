@@ -35,12 +35,14 @@ There are two main functions currently implemented in the Propagation component:
 * > nlohmann::json parentA
 * > nlohmann::json parentB
 * > int choice
+
 **propagateGeneration** requires parentA and parentB to be passed as JSON objects and also requires an integer to determine which propagation method to use. Currently, only one propagation method is active.
 
 ## propGenM0()
  Required parameters:
 * > nlohmann::json parentA
 * > nlohmann::json parentB
+
 **propGenM0** requires both parentA and parentB to be set before being passed; propGenM0 should only be called from **propagateGeneration** if the parents have already been set; otherwise, both need to be set through some function of the Fitness component.
 </details>
 
