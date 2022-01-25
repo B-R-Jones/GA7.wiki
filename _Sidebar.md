@@ -21,7 +21,7 @@ Listed below are each of the core components of GA7. Follow the link for more de
 > Expression allows each gene to be turned on/off and accumulate values accordingly to influence genetic fitness.
 
 ## [Fitness](https://github.com/B-R-Jones/GA7/wiki/Fitness)
-> The fitness components determine the fitness of each individual as compared to a target genome.
+> The Fitness components determine the fitness of each individual as compared to a target genome.
 
 ## [Mutators](https://github.com/B-R-Jones/GA7/wiki/Mutators)
 > Mutation is what allows our population to achieve genetic diversity by altering bases at a set frequency.
