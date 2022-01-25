@@ -2,6 +2,8 @@
 The Propagation component allows the simulation to create a new generation based off of the fittest parents of the previous generation. Currently, only one method of propagating a new generation is implemented, with more planned for future updates.
 
 # Dependencies
+<details>
+<summary>Click to expand!</summary>
 The Propogation component depends on the following inclusions:
 * ## iostream
 > iostream is required in virtually all components to allow some form of either input or output to the console.
@@ -20,3 +22,4 @@ The Propogation component depends on the following inclusions:
 
 * ## simSettings.h
 > Propagation, like other components, needs to be able to access SimSettings to get values for various settings.
+</details>
