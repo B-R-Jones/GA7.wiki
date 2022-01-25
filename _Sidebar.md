@@ -26,6 +26,9 @@ Listed below are each of the core components of GA7. Follow the link for more de
 ## [Mutators](https://github.com/B-R-Jones/GA7/wiki/Mutators)
 > Mutation is what allows our population to achieve genetic diversity by altering bases at a set frequency.
 
+## [Propagation](https://github.com/B-R-Jones/GA7/wiki/Propagation)
+> The Propagation components allow us to create a new generation based on chosen individuals from the previous one.
+
 ## [Parsers](https://github.com/B-R-Jones/GA7/wiki/Parsers)
 > While currently deprecated, Parsers are intended to analyze and show information on particular individuals or populations.
 
