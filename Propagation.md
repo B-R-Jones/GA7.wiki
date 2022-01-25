@@ -3,8 +3,8 @@ The Propagation component allows the simulation to create a new generation based
 
 # Dependencies
 <details>
-<summary>Click to expand!</summary>
-The Propogation component depends on the following inclusions:
+<summary> The Propogation component depends on the following inclusions:</summary>
+
 
 * ## iostream
 > iostream is required in virtually all components to allow some form of either input or output to the console.
