@@ -12,10 +12,9 @@ Because learning is fun, and learning hard things is even better.
 ***
 
 # Table of Contents:
-Listed below are each of the core components of GA7. Follow the link for more details on each section.
 
 <details>
-<summary>Click to expand!</summary>
+<summary>Listed below are each of the core components of GA7. Follow the link for more details on each section.</summary>
 
 ## [Constructors](https://github.com/B-R-Jones/GA7/wiki/Constructors)
 > Constructors are responsible for building each component of the simulation, from a single gene to the entire population
