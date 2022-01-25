@@ -1,5 +1,7 @@
 # Introduction:
 ## What is GA7?
+
+***
 GA7 (Genetic Algorithm v7) is a small-scale evolution simulation
 
 ## Who is GA7?
