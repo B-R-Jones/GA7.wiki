@@ -10,7 +10,7 @@ The Propogation component depends on the following inclusions:
 > iostream is required in virtually all components to allow some form of either input or output to the console.
 
 * ## nlohmann/json.hpp
-> The much-loved nlohman JSON library is what allows us to create virtually every object within the simulation and is necessary to create the newest individuals and their constituent genes.
+> The nlohman JSON library is what allows us to create virtually every object within the simulation and is necessary to create the newest individuals and their constituent genes.
 
 * ## fitness.h
 > As individuals are created in Propagation and returned from the Mutators, they are passed along to Fitness for evaluation against the target genome.
@@ -36,7 +36,18 @@ There are two main functions currently implemented in the Propagation component:
 * > nlohmann::json parentB
 * > int choice
 
-**propagateGeneration** requires parentA and parentB to be passed as JSON objects and also requires an integer to determine which propagation method to use. Currently, only one propagation method is active.
+**propagateGeneration** requires parentA and parentB to be passed as JSON objects and also requires an integer to determine which propagation method to use. Currently, only one propagation method is active. The function instantiates a new JSON object _pop_ which is set using the parents passed to **propagateGeneration**. The _pop_ object is then returned to the calling function as a new generation.
+
+`nlohmann::json propagateGeneration(nlohmann::json parentA, nlohmann::json parentB, int choice)
+{
+	nlohmann::json pop;
+	switch(choice)
+	{
+	case 0: pop = propGenM0(parentA, parentB);
+		break;
+	}
+	return pop;
+}`
 
 ## propGenM0()
  Required parameters:
