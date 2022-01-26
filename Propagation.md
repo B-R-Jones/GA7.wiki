@@ -38,7 +38,7 @@ There are two main functions currently implemented in the Propagation component:
 
 **propagateGeneration** requires parentA and parentB to be passed as JSON objects and also requires an integer to determine which propagation method to use. Currently, only one propagation method is active. The function instantiates a new JSON object _pop_ which is set using the parents passed to **propagateGeneration**. The _pop_ object is then returned to the calling function as a new generation.
 
-``nlohmann::json propagateGeneration(nlohmann::json parentA, nlohmann::json parentB, int choice)
+```nlohmann::json propagateGeneration(nlohmann::json parentA, nlohmann::json parentB, int choice)
 {
 	nlohmann::json pop;
 	switch(choice)
@@ -47,7 +47,8 @@ There are two main functions currently implemented in the Propagation component:
 		break;
 	}
 	return pop;
-}``
+}```
+
 
 ## propGenM0()
  Required parameters:
