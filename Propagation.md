@@ -47,7 +47,7 @@ There are two main functions currently implemented in the Propagation component:
 		break;
 	}
 	return pop;
-}```
+}``
 
 
 ## propGenM0()
