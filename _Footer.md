@@ -1,5 +1,6 @@
 # What can be expected in the future?
 Right now, I have a lot of plans for where I'd like to take GA7. The current items of interest (in no particular order) are:
+* Code cleanup and optimization
 * Multi-threading to increase speed and performance
 * ES (Environmental Shift) factor implementation
 * Implementation of resources to influence individual genetics
