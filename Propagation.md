@@ -39,7 +39,7 @@ Required parameters:
 * > nlohmann::json parentB
 * > int choice
 
-**propagateGeneration** requires parentA and parentB to be passed as JSON objects and also requires an integer to determine which propagation method to use. Currently, only one propagation method is active. The function instantiates a new JSON object _pop_ which is set using the parents passed to **propagateGeneration**. The _pop_ object is then returned to the calling function as a new generation.
+**propagateGeneration** requires parentA and parentB to be passed as JSON objects and also requires an integer to determine which propagation method to use. Currently, only one propagation method is active. The function instantiates a new JSON object _pop_ which is set using the parents passed to **propagateGeneration**. The _pop_ object is then returned to the calling method as a new generation.
 
 ```c++
 nlohmann::json propagateGeneration(nlohmann::json parentA, nlohmann::json parentB, int choice)
@@ -64,6 +64,10 @@ Required parameters:
 * > nlohmann::json parentB
 
 **propGenM0** requires both parentA and parentB to be set before being passed; propGenM0 should only be called from **propagateGeneration** if the parents have already been set; otherwise, both need to be set through some function of the Fitness component.
+
+**propGenM0** instantiates a new _pop_ object and increments an _indCount_ variable through a loop from 0 to the value returned by calling **getGenerationSize** in the SimSettings component. During each loop, a new _ind_ JSON object is created to hold the new individual and is given an ID equal to the current value of _indCount_. Next, another loop is run that increments a _chromCount_ variable from 0 to the value given by **getChromosomeCount**, also held in SimSettings. For each loop, the value of _chromCount_ is checked; if it is equal to 0, we assign the first chromosome of our new individual as the first chromosome of parentA - otherwise, if our chromCount is above 0, we set the second chromosome of parentB as our new individual's own second chromosome. This looping process ends in an individual that is a true diploid.
+
+Once our new _ind_ is created, we pass it to **mutate** (a piece of the Mutators component) where its bases are altered at a set frequency, and finally to fitnessEval, where a final fitness score is assigned to the individual. Once the new individual is finished being evaluated, it is added to the _pop_ object and the process is repeated until the generation size matches that found in **getGenerationSize**. Once this has been achieved the _pop_ object is returned to the calling method.
 
 ```c++
 nlohmann::json propGenM0(nlohmann::json parentA, nlohmann::json parentB)
