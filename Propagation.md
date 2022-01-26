@@ -31,14 +31,18 @@ There are two main functions currently implemented in the Propagation component:
 <summary>Click to view component functions</summary>
 
 ## propagateGeneration()
- Required parameters:
+<details>
+<summary>Click to view function</summary>
+
+Required parameters:
 * > nlohmann::json parentA
 * > nlohmann::json parentB
 * > int choice
 
 **propagateGeneration** requires parentA and parentB to be passed as JSON objects and also requires an integer to determine which propagation method to use. Currently, only one propagation method is active. The function instantiates a new JSON object _pop_ which is set using the parents passed to **propagateGeneration**. The _pop_ object is then returned to the calling function as a new generation.
 
-```nlohmann::json propagateGeneration(nlohmann::json parentA, nlohmann::json parentB, int choice)
+```c++
+nlohmann::json propagateGeneration(nlohmann::json parentA, nlohmann::json parentB, int choice)
 {
 	nlohmann::json pop;
 	switch(choice)
@@ -47,14 +51,48 @@ There are two main functions currently implemented in the Propagation component:
 		break;
 	}
 	return pop;
-}``
-
+}
+```
+</details>
 
 ## propGenM0()
- Required parameters:
+<details>
+<summary>Click to view function</summary>
+
+Required parameters:
 * > nlohmann::json parentA
 * > nlohmann::json parentB
 
 **propGenM0** requires both parentA and parentB to be set before being passed; propGenM0 should only be called from **propagateGeneration** if the parents have already been set; otherwise, both need to be set through some function of the Fitness component.
+
+```c++
+nlohmann::json propGenM0(nlohmann::json parentA, nlohmann::json parentB)
+{
+	nlohmann::json pop;
+	for (int indCount = 0; indCount < getGenerationSize(); ++indCount)
+	{
+		nlohmann::json ind;
+		ind["id"] = indCount;
+		for (int chromCount = 0; chromCount < getChromosomeCount(); ++chromCount)
+		{
+			if (chromCount == 0)
+			{
+				ind["chromosomes"].push_back(parentA["chromosomes"].at(chromCount));
+			}
+			else
+			{
+				ind["chromosomes"].push_back(parentB["chromosomes"].at(chromCount));
+			}
+		}
+		mutate(ind);
+		fitnessEval(ind);
+		pop["individuals"].push_back(ind);
+	}
+	return pop;
+}
+```
+
+</details>
+
 </details>
 
