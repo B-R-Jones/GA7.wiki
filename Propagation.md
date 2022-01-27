@@ -10,7 +10,7 @@ The Propogation component depends on the following inclusions:
 > iostream is required in virtually all components to allow some form of either input or output to the console.
 
 ### nlohmann/json.hpp
-> The nlohman JSON library is what allows us to create virtually every object within the simulation and is necessary to create the newest individuals and their constituent genes.
+> The nlohman JSON library is what allows the creation of every object within the simulation and is necessary to create the newest individuals and their constituent genes.
 
 ### fitness.h
 > As individuals are created in Propagation and returned from the Mutators, they are passed along to Fitness for evaluation against the target genome.
