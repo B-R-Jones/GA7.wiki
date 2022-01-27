@@ -2,8 +2,9 @@
 The Propagation component allows the simulation to create a new generation based off of the fittest parents of the previous generation. Currently, only one method of propagating a new generation is implemented, with more planned for future updates.
 
 ## Dependencies
-<details>
 The Propogation component depends on the following inclusions:
+<details>
+
 <summary>Click to view dependencies</summary>
 
 ### iostream
