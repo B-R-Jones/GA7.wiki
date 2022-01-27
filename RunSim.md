@@ -7,15 +7,15 @@ RunSim (or SimPkg) is where the simulation itself is ran and controlled from. It
 
 <summary>Click to view dependencies</summary>
 
-* ### iostream
-* ### iomanip
-* ### fstream
-* ### nlohmann/json.hpp
-* ### constructors
-* ### fitness
-* ### mutators
-* ### propagation
-* ### simSettings
+### iostream
+### iomanip
+### fstream
+### nlohmann/json.hpp
+### constructors
+### fitness
+### mutators
+### propagation
+### simSettings
 
 </details>
 
